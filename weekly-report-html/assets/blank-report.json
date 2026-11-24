@@ -1,0 +1,12 @@
+{
+  "template": true,
+  "date": "每周模板",
+  "reportName": "工作周报",
+  "brandColor": "#243e83",
+  "accentColor": "#007e79",
+  "items": [
+    { "title": "重点项目进展" },
+    { "title": "运营与交付" },
+    { "title": "协作与跟进", "openLabel": "下周计划" }
+  ]
+}
